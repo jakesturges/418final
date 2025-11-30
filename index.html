@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harpy - Advanced Cybersecurity Platform</title>
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.14.1/themes/ui-darkness/jquery-ui.css">
+    <!-- Slick Slider CSS -->
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+
+    <!-- Google Fonts CDN  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+
+    <!-- My Style Sheet  -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- jQuery & jQuery UI -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous" defer></script>
+    <script src="https://code.jquery.com/ui/1.14.1/jquery-ui.js" defer></script>
+
+    <!-- Slick Slider JS -->
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js" defer></script>
+
+    <!-- My JavaScript File  -->
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- Top Banner -->
+    <section class="top-banner">
+        <p>Master Penetration Testing & Ethical Hacking</p>
+    </section>
+    <section id="background">
+        <!-- Navigation Section -->
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <span class="logo-text">H/\rpy</span>
+                </div>
+                <div class="nav-links">
+                    <a href="#about">About</a>
+                    <span class="separator">/</span>
+                    <a href="#solutions">Tools</a>
+                    <span class="separator">/</span>
+                    <button id="access-credentials-button" class="cta-button">Access Credentials</button>
+                </div>
+            </div>
+        </nav>
+        <!-- Hero -->
+        <section class="hero">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <h1 class="hero-title">Link Into the Harpy Network</h1>
+                    <p class="hero-description">
+                        Join an elite cadre of infiltrators, cipher-artists, and dark-web tacticians. Train, collaborate, and deploy tools designed to recon, breach, and dominate the digital frontier.
+                    </p>
+                    <div class="hero-buttons">
+                        <button class="btn-primary">Explore Platform ></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </section>
+    <!-- About Section -->
+    <section id="about-section">
+        <div class="about-container">
+            <h2 class="section-title">About Harpy</h2>
+            <div class="about-content">
+                <p class="about-text">
+                    Harpy is an elite cybersecurity platform designed for penetration testers, ethical hackers, and security professionals who operate at the cutting edge of digital defense.
+                </p>
+                <p class="about-text">
+                    Our network provides access to advanced tools, real-time threat intelligence, collaborative training environments, and a community of experts dedicated to pushing the boundaries of security research.
+                </p>
+                <p class="about-text">
+                    Join forces with top-tier operatives to master the art of digital infiltration, vulnerability assessment, and secure system architecture. Every tool, every technique, every mission—crafted for those who refuse to accept the status quo.
+                </p>
+                <div class="about-features">
+                    <div class="feature-item">
+                        <h3>Advanced Tool Suite</h3>
+                        <p>Access industry-leading penetration testing and security analysis tools.</p>
+                    </div>
+                    <div class="feature-item">
+                        <h3>Expert Community</h3>
+                        <p>Connect with elite security professionals and ethical hackers worldwide.</p>
+                    </div>
+                    <div class="feature-item">
+                        <h3>Real-Time Intelligence</h3>
+                        <p>Stay ahead with cutting-edge threat intelligence and vulnerability feeds.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Tools Section -->
+    <section id="tools-section">
+        <div class="tools-container">
+            <h2 class="section-title">Cybersecurity Tools</h2>
+            <div class="tools-slider">
+            </div>
+        </div>
+    </section>
+    
+    <!-- Message on Page Load -->
+    <div id="alias-dialog" title="ACCESS POINT LOCKED">
+        <p>Identify yourself, operative.</p>
+        <label for="alias-input">Enter your alias:</label>
+        <input type="text" id="alias-input">
+    </div>
+    <!-- Welcome Message  -->
+    <div id="welcome-dialog" title="SYSTEM ACCESS GRANTED">
+        <p id="welcome-message"></p>
+    </div>
+</body>
+</html>
+
